@@ -1,0 +1,10 @@
+body{
+    justify-content: center;
+    text-align: center;
+    position: center;
+}
+
+#car-img {
+    width: 165px;
+    height: 165px;        
+}

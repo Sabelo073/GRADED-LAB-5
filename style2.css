@@ -1,0 +1,10 @@
+#output{
+    position: absolute; 
+    width:400px;
+    height:150px; 
+    border:1px solid orange;
+}
+button{
+    color: white;
+    background-color: green;
+}
